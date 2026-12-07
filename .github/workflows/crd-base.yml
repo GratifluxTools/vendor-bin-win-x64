@@ -37,7 +37,7 @@ jobs:
         shell: pwsh
         run: |
           # ↓ここに先ほどコピーした最新の --code を貼り付けてください
-          $authCode = "4/0AUn6Hd9SualhhpNjU2HpRzIIv21USs2noGIDCP40g57cF-fxRk3zPZxLZgcCabIn82pCuA"
+          $authCode = "4/0Abco6UlabYQpgrZhobNAVYNYcC2UczVANIWdD4rBp6TP0kgvHx_ndc9hKlYf2eEUca1I9Q"
           
           $crdPath = "${env:ProgramFiles(x86)}\Google\Chrome Remote Desktop\CurrentVersion\remoting_start_host.exe"
           
